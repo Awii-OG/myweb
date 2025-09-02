@@ -6,8 +6,8 @@ const School = () => {
             
         
             <div className="SchoolPara">
-            <p>Currently enrolled in <a href= "https://www.uhv.edu/" target="_blank" rel="noreferrer"> University of Houston - Victoria </a></p>
-            <p>Pursuing Bachelors of Science in Computer Information Systems</p>
+            <p>Completed my Bachelors at:  <a href= "https://www.uhv.edu/" target="_blank" rel="noreferrer"> University of Houston - Victoria </a></p>
+            <p>Bachelors of Science in Computer Information Systems</p>
             <p>Current Major GPA: 3.3</p>
             </div>
 
